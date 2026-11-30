@@ -17,7 +17,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |---|---|---|---|
-| 2 | Functions & Arrays |Practiced C++ functions and array operations.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab02-functions-arrays) | Practiced C++ functions and array operations.
+| 2 | Functions & Arrays |Practiced C++ functions and array operations.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab02-functions-arrays) |
 | 3 | Complexity Analysis | Compared algorithm efficiency using Big-O notation. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | Implemented dynamic arrays with insertion, deletion and searching. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Created a singly linked list and implemented its basic operations. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab05-linked-list) |
