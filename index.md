@@ -1,33 +1,31 @@
 ---
-title: YOUR NAME
+title: ahmedshahwan77
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm ahmedshahwan77 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+[GitHub](https://github.com/ahmedshahwan77)
 
 ---
 
 ## 🧱 CMP2003 Labs
 
 | Lab | Topic | What I built | Code |
-|:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab01-git-introduction) |
-| 2 | Functions & Arrays | C++ functions working on arrays | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab02-functions-arrays) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 4 | Array List | A dynamic array list: insert, remove, search | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab04-array-list) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
-| 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
+|---|---|---|---|
+| 2 | Functions & Arrays |Practiced C++ functions and array operations.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab02-functions-arrays) | Practiced C++ functions and array operations.
+| 3 | Complexity Analysis | Compared algorithm efficiency using Big-O notation. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab03-complexity-analysis) |
+| 4 | Array List | Implemented dynamic arrays with insertion, deletion and searching. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab04-array-list) |
+| 5 | Linked List | Created a singly linked list and implemented its basic operations. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab05-linked-list) |
+| 6 | Array-Based Linked List & Recursion | practiced array-based linked lists and recursive functions. | [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
+| 7 | Stacks & Queues |Implemented stacks and queues using arrays and linked lists.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab07-stacks-queues) |
+| 8 | Searching & Hashing |Explored searching algorithms and hash tables.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab08-searching-hashing) |
+| 9 | Sorting |implemented and compared different sorting algorithms.| [view](https://github.com/ahmedshahwan77/ahmedshahwan77.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
 ---
 
@@ -52,4 +50,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab was Lab 9 (Sorting). The most challenging part was understanding the differences between sorting algorithms. I learned how to compare their efficiency and choose the most suitable algorithm for different situations.
